@@ -1,9 +1,3 @@
-<!--
-  GitHub profile README for Sonny Crawford.
-  Before uploading: replace sonny831 everywhere (see SETUP.md for a one-line command).
-  Preview in VS Code: open this file and press Ctrl+Shift+V.
--->
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0D1117,55:1F3864,100:00B4D8&text=Sonny%20Crawford&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Penetration%20Testing%20%7C%20Application%20Security%20%7C%20Security%20Tooling&descSize=17&descAlignY=60&animation=fadeIn" alt="Sonny Crawford: Penetration Testing, Application Security, Security Tooling" width="100%" />
 </p>
@@ -16,7 +10,6 @@
   <a href="https://linkedin.com/in/SonnyCrawford"><img src="https://img.shields.io/badge/LinkedIn-Sonny%20Crawford-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://tryhackme.com/p/sonny831"><img src="https://img.shields.io/badge/TryHackMe-19%20rooms-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe: 19 rooms" /></a>
   <img src="https://img.shields.io/badge/Melbourne-Australia-1F3864?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Melbourne, Australia" />
-  <img src="https://img.shields.io/badge/Open%20to-Pentest%20%26%20AppSec%20roles-00B4D8?style=for-the-badge" alt="Open to pentest and AppSec roles" />
 </p>
 
 ```console
@@ -28,10 +21,7 @@ sonny@melbourne:~$ cat highlights.txt
 [+] Web app testing: SQL injection, WPScan findings, proof-of-concept exploits, WAF bypasses
 [+] RMIT capstone: 24 findings across web, licensing and mobile code, mapped to OWASP/CWE
 [+] Endpoint security for small businesses with Huntress and Seqrite (EDR / XDR)
-[+] Two live websites built on AWS: Amplify, Lambda, S3, EC2, Route 53, SES, SNS, WAF
-
-sonny@melbourne:~$ cat looking_for.txt
-Junior penetration testing and application security roles in Melbourne.
+[+] Three live websites built on AWS: secure101.co, azotus.org, ardford.co
 ```
 
 ## Featured projects
@@ -69,8 +59,8 @@ Agent-driven testing lab with task planning, tool execution, model API integrati
 </td>
 <td width="50%" valign="top">
 
-### Azotus and Ardford websites
-Full websites for [Azotus](https://azotus.org), a malaria-care initiative in Kenya, and [Ardford](https://ardford.co), a Melbourne alcohol-free perfume brand. Hosted on AWS with Amplify, Lambda, S3, EC2, Route 53, IAM, SES, SNS and AWS WAF. Live fundraising totals come from [azotus-campaign-progress](https://github.com/sonny831/azotus-campaign-progress), a scheduled GitHub Actions job that stores public figures only.
+### Secure101, Azotus and Ardford websites
+Full websites for [Secure101](https://secure101.co), the cybersecurity firm where I intern; [Azotus](https://azotus.org), a malaria-care initiative in Kenya; and [Ardford](https://ardford.co), a Melbourne alcohol-free perfume brand. All three run on AWS: Amplify, Lambda, S3, EC2, Route 53, IAM, SES, SNS and AWS WAF. Live fundraising totals on azotus.org come from [azotus-campaign-progress](https://github.com/sonny831/azotus-campaign-progress), a scheduled GitHub Actions job that stores public figures only.
 
 `AWS` `JavaScript` `Figma` `GitHub Actions`
 
@@ -123,28 +113,6 @@ Internal lead-management and outreach platform: lead discovery, company enrichme
 <!-- TryHackMe's official badge looked out of date on 10 Dec 2026 (it showed 0 rooms). Once it shows your real count, swap it in:
 <a href="https://tryhackme.com/p/sonny831"><img src="https://tryhackme-badges.s3.amazonaws.com/sonny831.png" alt="TryHackMe badge" /></a>
 -->
-
-## Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sonny831&theme=dark&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" alt="GitHub contribution streak" />
-</p>
-
-<!-- GitHub Readme Stats cards. The public server was down (503) on 10 Dec 2026. Deploy your own free copy on Vercel
-     (github.com/anuraghazra/github-readme-stats, "Deploy on your own"), then put your URL in place of the one below:
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sonny831&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonny831&layout=compact&hide_border=true&bg_color=0D1117&title_color=00B4D8&text_color=C9D1D9" alt="Top languages" />
-</p>
--->
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonny831/sonny831/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sonny831/sonny831/output/github-snake.svg" />
-    <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/sonny831/sonny831/output/github-snake.svg" />
-  </picture>
-</p>
 
 <p align="center"><sub>All testing shown here was authorised, or done in labs built for it.</sub></p>
 
