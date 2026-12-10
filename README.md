@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0D1117,55:1F3864,100:00B4D8&text=Sonny%20Crawford&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Penetration%20Testing%20%7C%20Application%20Security%20%7C%20Security%20Tooling&descSize=17&descAlignY=60&animation=fadeIn" alt="Sonny Crawford: Penetration Testing, Application Security, Security Tooling" width="100%" />
+  <img src="./assets/header.svg" alt="Sonny Crawford: Penetration Testing, Application Security, Security Tooling" width="100%" />
 </p>
 
 <p align="center">
